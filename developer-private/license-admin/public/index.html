@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Billar Control · Licencias privadas</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">BC</div>
+        <div>
+          <p class="eyebrow">ENTORNO PRIVADO</p>
+          <h1>Administración de licencias</h1>
+          <p class="muted">Billar Control · emisión manual y auditoría</p>
+        </div>
+      </header>
+
+      <section id="login-view" class="card" aria-labelledby="login-title">
+        <h2 id="login-title">Acceso del desarrollador</h2>
+        <p class="muted">Ingresa las credenciales privadas configuradas en el servidor.</p>
+        <form id="login-form" class="form-grid">
+          <label>Usuario
+            <input name="username" autocomplete="username" required maxlength="80">
+          </label>
+          <label>Contraseña
+            <input name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <label>Código autenticador
+            <input name="totp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+          </label>
+          <button type="submit" class="primary">Iniciar sesión</button>
+          <p id="login-message" class="message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="admin-view" hidden>
+        <div class="toolbar card">
+          <div>
+            <p class="eyebrow">SESIÓN ADMINISTRATIVA</p>
+            <strong id="signed-in-user"></strong>
+          </div>
+          <div class="toolbar-actions">
+            <button id="show-public-key" type="button" class="secondary">Consultar clave para la app</button>
+            <button id="refresh-licenses" type="button" class="secondary">Actualizar</button>
+            <button id="logout" type="button" class="danger-outline">Cerrar sesión</button>
+          </div>
+        </div>
+
+        <section class="card">
+          <h2>Emitir licencia</h2>
+          <p class="muted">La huella debe corresponder a la clave pública creada en el teléfono. El servidor firma el token; este panel nunca recibe ni muestra la clave privada.</p>
+          <form id="issue-form" class="form-grid two-columns">
+            <label>Huella del dispositivo (SHA-256 base64url)
+              <input name="deviceThumbprint" required minlength="43" maxlength="43" pattern="[A-Za-z0-9_-]{43}" autocomplete="off">
+            </label>
+            <label>Etiqueta para identificar el teléfono
+              <input name="deviceLabel" maxlength="100" placeholder="Opcional; por ejemplo, modelo o cliente">
+            </label>
+            <label>Plan
+              <select name="plan" required>
+                <option value="P30D">30 días</option>
+                <option value="P90D">90 días</option>
+                <option value="P180D">180 días</option>
+                <option value="P365D">365 días</option>
+                <option value="LIFETIME">Vitalicia</option>
+              </select>
+            </label>
+            <label>Comprobación de compra
+              <select name="purchaseMode" id="purchase-mode" required>
+                <option value="hotmart">Hotmart — verificación manual</option>
+                <option value="exception">Cortesía/otra excepción documentada</option>
+              </select>
+            </label>
+            <div id="hotmart-fields" class="subform">
+              <label>Referencia de compra Hotmart
+                <input name="purchaseReference" maxlength="120" autocomplete="off">
+              </label>
+              <label class="check-row">
+                <input name="purchaseVerified" type="checkbox">
+                Confirmo que revisé y verifiqué manualmente la compra en Hotmart
+              </label>
+              <label>Nota de revisión (opcional)
+                <input name="purchaseNote" maxlength="500">
+              </label>
+            </div>
+            <div id="exception-fields" class="subform" hidden>
+              <label>Justificación obligatoria
+                <textarea name="exceptionReason" rows="3" maxlength="500"></textarea>
+              </label>
+            </div>
+            <button type="submit" class="primary">Firmar y registrar licencia</button>
+            <p id="issue-message" class="message" role="status" aria-live="polite"></p>
+          </form>
+          <div id="issued-token" class="token-box" hidden>
+            <label for="token-value">Licencia firmada para entregar al cliente</label>
+            <textarea id="token-value" readonly rows="5" spellcheck="false"></textarea>
+            <button id="copy-token" type="button" class="secondary">Copiar licencia</button>
+          </div>
+          <div id="public-key-box" class="token-box" hidden>
+            <label for="public-key-value">Clave pública de verificación (no es secreta)</label>
+            <textarea id="public-key-value" readonly rows="2" spellcheck="false"></textarea>
+            <p id="public-key-id" class="muted"></p>
+            <p class="muted">Copia el identificador y esta clave pública en el archivo .env.local del cliente. La clave pública no es secreta; nunca copies una clave privada.</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-heading">
+            <div>
+              <h2>Licencias y dispositivos</h2>
+              <p class="muted">El estado “Activada” se confirma desde la app cliente; las transferencias y revocaciones quedan registradas en el historial.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Emisión</th><th>Plan</th><th>Dispositivo</th><th>Estado</th>
+                  <th>Vence</th><th>Compra</th><th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="license-rows"></tbody>
+            </table>
+          </div>
+          <p id="list-message" class="message" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <dialog id="events-dialog" class="events-dialog">
+        <div class="dialog-heading">
+          <h2>Registro de eventos</h2>
+          <button id="close-events" type="button" class="secondary">Cerrar</button>
+        </div>
+        <ol id="event-list" class="event-list"></ol>
+      </dialog>
+
+      <footer>
+        <p>Acceso restringido. No contiene integración automática con pagos ni activación automática del cliente.</p>
+      </footer>
+    </main>
+  </body>
+</html>

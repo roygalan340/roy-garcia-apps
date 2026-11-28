@@ -1,0 +1,33 @@
+{
+  "storeName": "Roy Garcia IMPRENTA",
+  "tagline": "Tu mejor opción en Sellos de Goma",
+  "subtitle": "Sellos de Goma • Tarjetas • Más",
+  "logoUrl": "/logo.png",
+  "whatsappNumber": "59169240891",
+  "displayPhone": "69240891",
+  "address": "Calle Aroma 344, entre Caballero y Charcas",
+  "businessHours": "Lunes a Sábado: 8:30 AM - 19:30 PM",
+  "bannerImages": [
+    {
+      "id": "banner-1",
+      "title": "Calidad y Precio Justo",
+      "subtitle": "Sellos automáticos de máxima durabilidad y definición",
+      "image": "/stamps/banner_duo.png",
+      "linkCategory": "Rectangulares"
+    },
+    {
+      "id": "banner-2",
+      "title": "Catálogo de Sellos de Goma",
+      "subtitle": "Modelos variados • Precios justos • Envío rápido por Yango",
+      "image": "/stamps/promo_poster.png",
+      "linkCategory": "Todos"
+    },
+    {
+      "id": "banner-3",
+      "title": "Especialistas en Sellos",
+      "subtitle": "Variedad de modelos de escritorio, bolsillo y circulares",
+      "image": "/stamps/variety.png",
+      "linkCategory": "De Bolsillo"
+    }
+  ]
+}

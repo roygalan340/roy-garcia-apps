@@ -1,0 +1,7 @@
+FASE B baseline
+
+The private license-admin destination did not exist before this phase.
+This project is being created as a separate subproject inside the verified work copy.
+No client, Android, APK/AAB, ZIP, or signing files are in scope for modification.
+No production signing key or administrator credential has been generated or read.
+The production Ed25519 private key must be provisioned later outside the source tree.

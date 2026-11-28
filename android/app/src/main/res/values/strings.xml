@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Billar Control</string>
+    <string name="title_activity_main">Billar Control</string>
+    <string name="package_name">com.billarcontrol.app</string>
+    <string name="custom_url_scheme">com.billarcontrol.app</string>
+</resources>

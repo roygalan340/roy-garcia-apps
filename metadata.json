@@ -1,0 +1,8 @@
+{
+  "name": "Billar Control - Sistema para Salón de Billar",
+  "description": "Aplicación móvil y sistema integral para administración de salones de billar, control de mesas con cronómetro en tiempo real, ventas de productos, caja y reportes en Bolivianos (Bs).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

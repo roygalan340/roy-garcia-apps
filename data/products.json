@@ -1,0 +1,282 @@
+[
+  {
+    "id": "prod-s842",
+    "code": "S-842",
+    "name": "Sello de Escritorio",
+    "category": "Otros",
+    "size": "37 x 14",
+    "price": 80,
+    "description": "Sello de escritorio, para pie de firma o sello empresarial con tinta azul incluida.",
+    "image": "/uploads/upload-1794285545146-0f0tj.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Autoentintable",
+      "Impresión nítida",
+      "Alta durabilidad"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-s722",
+    "code": "S-722",
+    "name": "Profesional Compacto",
+    "category": "Rectangulares",
+    "size": "37 × 14 mm",
+    "price": 70,
+    "description": "Sello automático versátil para médicos, abogados, docentes y profesionales. Tamaño estándar de uso diario.",
+    "image": "/uploads/upload-1794316774368-y4m0e.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Autoentintable",
+      "Mecanismo suave",
+      "Tinta indeleble"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-pocket",
+    "code": "Pocket 37x14",
+    "name": "Sello de Bolsillo Portátil",
+    "category": "De Bolsillo",
+    "size": "37 × 14 mm",
+    "price": 90,
+    "description": "Práctico diseño retráctil ultra compacto con clip. Llévalo en el bolsillo de la camisa o bata sin mancharte.",
+    "image": "/uploads/upload-1794286970145-63h6r.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Retráctil con clip",
+      "Cero derrames",
+      "Ideal para visitas"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-redondo-38",
+    "code": "Redondo 3.5 cm",
+    "name": "Sello Redondo Ø 38 mm",
+    "category": "Redondos",
+    "size": "Diámetro 3,5 cm (38 mm)",
+    "price": 80,
+    "description": "Sello circular con tapa giratoria de cierre hermético. Perfecto para logos institucionales, siglas o visto bueno.",
+    "image": "/uploads/upload-1794318149294-ueu6x.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Tapa giratoria con traba",
+      "Grabado nítido de alta precisión",
+      "Goma de larga vida"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-910",
+    "code": "910",
+    "name": "Línea Básica Breve",
+    "category": "Rectangulares",
+    "size": "26 × 10 mm",
+    "price": 55,
+    "description": "Excelente para 1 o 2 líneas breves, iniciales, números de trámite o firmas pequeñas.",
+    "image": "/uploads/upload-1794316840093-jqr3l.jpg",
+    "featured": false,
+    "active": true,
+    "features": [
+      "Tamaño mini",
+      "Económico",
+      "Mecanismo confiable"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-911",
+    "code": "911",
+    "name": "Nombre y Registro",
+    "category": "Rectangulares",
+    "size": "37 × 14 mm",
+    "price": 65,
+    "description": "El clásico para nombre completo y registro profesional. Rendimiento garantizado para miles de estampados.",
+    "image": "/uploads/upload-1794316908826-lq52g.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Autoentintable",
+      "Repuestos disponibles",
+      "Cuerpo resistente"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-912",
+    "code": "912",
+    "name": "Estándar 3 Líneas",
+    "category": "Rectangulares",
+    "size": "47 × 18 mm",
+    "price": 75,
+    "description": "Permite 3 a 4 líneas de información: nombre, profesión, colegio profesional y teléfono.",
+    "image": "/uploads/upload-1794316998440-9xu5b.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Ventana transparente para guía",
+      "Almohadilla intercambiable",
+      "Precisión en estampado"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-913",
+    "code": "913",
+    "name": "Corporativo 5 Líneas",
+    "category": "Rectangulares",
+    "size": "58 × 22 mm",
+    "price": 85,
+    "description": "Gran área para datos de empresa, razón social, NIT, dirección y teléfonos.",
+    "image": "/uploads/upload-1794317049917-w2jio.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Amplio espacio de texto",
+      "Goma fotopolímero HD",
+      "Base antideslizante"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-redondo-40",
+    "code": "Redondo 4 cm",
+    "name": "Sello Redondo Ø 40 mm",
+    "category": "Redondos",
+    "size": "Diámetro 4 cm (40 mm)",
+    "price": 95,
+    "description": "Diámetro estándar para empresas, secretarías, fundaciones y colegios profesionales.",
+    "image": "/uploads/upload-1794318149294-ueu6x.jpg",
+    "featured": true,
+    "active": true,
+    "features": [
+      "Almohadilla redonda reemplazable",
+      "Mecanismo equilibrado",
+      "Borde nítido"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-redondo-50",
+    "code": "Redondo 5 cm",
+    "name": "Sello Redondo Grande Ø 50 mm",
+    "category": "Redondos",
+    "size": "Diámetro 5 cm (50 mm)",
+    "price": 110,
+    "description": "Sello circular de gran impacto para membrete oficial, escudos institucionales y certificaciones.",
+    "image": "/uploads/upload-1794318149294-ueu6x.jpg",
+    "featured": false,
+    "active": true,
+    "features": [
+      "Gran diámetro de 50 mm",
+      "Visibilidad máxima",
+      "Calidad insuperable"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-ovalado",
+    "code": "Oval-45",
+    "name": "Sello Ovalado Ejecutivo",
+    "category": "Ovalados",
+    "size": "45 × 30 mm",
+    "price": 95,
+    "description": "Diseño elegante y distintivo para firmas, directores de área y sellos de aprobación.",
+    "image": "/uploads/upload-1794317493987-6igtd.jpg",
+    "featured": false,
+    "active": true,
+    "features": [
+      "Formato ovalado único",
+      "Almohadilla integrada",
+      "Estilo clásico"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-pie-firma",
+    "code": "Firma-Pro",
+    "name": "Sello Pie de Firma",
+    "category": "Pie de Firma",
+    "size": "60 × 20 mm",
+    "price": 90,
+    "description": "Proporción alargada diseñada específicamente para trazo de rúbrica, aclaración y cargo debajo.",
+    "image": "/uploads/upload-1794317326470-yminx.jpg",
+    "featured": false,
+    "active": true,
+    "features": [
+      "Largo especial para rúbrica",
+      "Tinta secado rápido",
+      "Alta precisión"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-triangular",
+    "code": "Triang-40",
+    "name": "Sello Triangular de Control",
+    "category": "Triangulares",
+    "size": "40 × 40 mm",
+    "price": 85,
+    "description": "Ideal para control de calidad, despacho de almacén, revisión técnica o sellos de advertencia.",
+    "image": "/uploads/upload-1794317538565-438t6.jpg",
+    "featured": false,
+    "active": true,
+    "features": [
+      "Geometría triangular",
+      "Destaca al instante",
+      "Uso rudo"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  },
+  {
+    "id": "prod-custom",
+    "code": "Personalizado",
+    "name": "Sello Especial a Medida",
+    "category": "Personalizados",
+    "size": "A convenir con cliente",
+    "price": 120,
+    "description": "Fabricación con logo vectorial exacto, fuentes personalizadas o dimensiones especiales no estándar.",
+    "image": "/uploads/upload-1794287053294-ucrrn.jpg",
+    "featured": false,
+    "active": true,
+    "features": [
+      "100% Personalizado",
+      "Vectorización incluida",
+      "Asesoría directa"
+    ],
+    "inks": [
+      "Azul"
+    ]
+  }
+]

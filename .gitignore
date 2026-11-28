@@ -1,0 +1,28 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Binarios compilados (APK/AAB se distribuyen aparte, no en el repo)
+*.apk
+*.aab
+versiones-antiguas/
+
+# Codigo legado del proyecto anterior (contiene claves de desarrollo viejas)
+_legacy_src/
+
+# Android - archivos generados y locales
+android/.gradle/
+android/build/
+android/app/build/
+android/app/build-diagnostic*/
+android/app/release/
+android/local.properties
+android/captures/
+*.iml
+.idea/
+.aistudio/

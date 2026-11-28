@@ -1,0 +1,9 @@
+NODE_ENV: production
+HOST: 0.0.0.0
+PUBLIC_ORIGIN: https://billar-license-admin-486805107513.us-central1.run.app
+CLIENT_ORIGINS: https://localhost,capacitor://localhost
+LICENSE_DATABASE_PATH: /tmp/licenses.sqlite
+LICENSE_DATABASE_GCS_BUCKET: billar-control-licenses-data
+LICENSE_SIGNING_KID: billar-lic-2026-11
+ADMIN_USERNAME: roygarcia
+SESSION_TTL_SECONDS: "28800"

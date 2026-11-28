@@ -1,0 +1,15 @@
+{
+  "name": "billar-control-private-license-admin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.mjs",
+    "test": "node --test",
+    "setup:admin": "node scripts/setup-admin.mjs",
+    "keys:generate": "node --env-file=.env scripts/generate-signing-key.mjs"
+  }
+}
